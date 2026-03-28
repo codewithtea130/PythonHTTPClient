@@ -3,7 +3,11 @@ from urllib.parse import urlparse
 
 
 def get_user_input(url):
-    url = "https://httpbin.org/cookies/set?session=abc123"
+    # url = "http://httpbin.org/redirect/1"
+    # url = "https://httpbin.org/cookies/set?session=abc123"
+    # url = "https://httpbin.org/redirect/2"
+    # url = "https://httpbin.org/redirect-to?url=https://httpbin.org/get"
+    # url = "https://httpbin.org/get?name=python&project=http-client"
     if not url:
         url = input("Enter the Url:")
 

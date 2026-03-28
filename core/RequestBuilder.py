@@ -12,4 +12,4 @@ def build_request(parsed_url, cookie):
 
     request += "Connection: close\r\n"
     request += "\r\n"
-    return request
+    return request.encode()
