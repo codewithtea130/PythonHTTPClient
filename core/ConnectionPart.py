@@ -4,7 +4,6 @@ import ssl
 
 def connect_send_receive_data(parsed_url, request, port):
     host = parsed_url.netloc
-    print(request, port)
     sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     sock.settimeout(5)
     response = b""
@@ -40,5 +39,4 @@ def connect_send_receive_data(parsed_url, request, port):
     except Exception as e:
         print(f"Error {e}")
         return b""
-
     return response

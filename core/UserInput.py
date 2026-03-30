@@ -4,6 +4,7 @@ from urllib.parse import urlparse
 
 def get_user_input(url):
     # url = "http://httpbin.org/redirect/1"
+    # url = "https://httpbin.org/response-headers?Set-Cookie=session=abc123&Location=/cookies&status=302"
     # url = "https://httpbin.org/cookies/set?session=abc123"
     # url = "https://httpbin.org/redirect/2"
     # url = "https://httpbin.org/redirect-to?url=https://httpbin.org/get"
